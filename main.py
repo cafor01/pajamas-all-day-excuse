@@ -3,7 +3,7 @@
 
 from pathlib import Path
 
-EXCUSE = "If I put on real pants, my dog thinks we're going for a walk, and I just can't lie to a dog all day."
+EXCUSE = "My beagle thinks real pants mean a walk, and I can't lie to that face until bedtime."
 
 DEFAULT_OUTPUT = Path("/output/entry.txt")
 
