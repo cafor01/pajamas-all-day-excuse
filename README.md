@@ -9,9 +9,9 @@
 
 ## The line
 
-> My beagle thinks real pants mean a walk, and I can't lie to that face until bedtime.
+> My beagle thinks real pants mean a walk, and I can't spend all day breaking his heart.
 
-84 characters, 17 words, first person, one line. No quotes, title, links, handles,
+86 characters, 17 words, first person, one line. No quotes, title, links, handles,
 emoji, or judge address.
 
 ## How to run
@@ -51,21 +51,29 @@ humor, human, and originality. **5 shortlisted** (25–26 of 30):
 4. `My cat chewed a hole in my only real pants and then stared at me like she'd done me a favor.` — 25
 5. `My neighbor called my pajamas a nice linen set, so now they're a linen set and I'm not correcting her.` — 25
 
-**Revision round — 14 tightened variants drafted** in a second working-dir log
-(`work/candidates-revise.md`, not part of this entry repository), all keeping
-the dog mechanism. Two reviewers had scored the round-1 line 7–8 funny, 9
-human, 6 original, and 8–9 simple, with notes to cut "just", tighten the middle
-and tail, test breed specificity, and weigh "all day" against a fresher cutoff.
-Each variant was scored 1–10 on funny, human, original, and simple. **1 winner
-chosen** (35/40):
+**Revision 1 — 14 tightened dog-mechanism variants** in
+`work/candidates-revise.md` (not part of this entry repository). **1 winner
+chosen**: the 84-character beagle line with `that face` and `until bedtime`.
 
-> My beagle thinks real pants mean a walk, and I can't lie to that face until bedtime.
+**Final revision — 19 ending variants** in `work/candidates-revise2.md` (not
+part of this entry repository), all holding the setup fixed and changing only
+the ending. Two reviewers re-scored the 84-character line at 7/8/7/9 and
+7/9/6/9, both asking to fix the dull `until bedtime` ending and the slight
+`that face` cliché. Endings tested: **all day**, **entire day**, **until
+bedtime**, **breaking his heart**, my own custom hybrids, and the ownership
+phrasing (`my own dog`). Each was scored 1–10 on funny, human, original, and
+simple. **1 final winner chosen** (34/40 — 9/9/8/8):
 
-Against the revision log's 8/9/6/8 baseline, it scored 9 funny, 9 human, 8
-original, and 9 simple: 16 characters shorter, a concrete breed that makes
-"that face" a picture, and "until bedtime" as a specific cutoff that doubles as
-a pajama link instead of restating "all day". All variants stayed within the
-70–130-character revision target.
+> My beagle thinks real pants mean a walk, and I can't spend all day breaking his heart.
+
+It won as a hybrid of the two reviewers' fixes: `spend all day` restores the
+whole-day stake and self-deprecation, while `breaking his heart` supplies the
+sharper emotional snap, dropping both `that face` and `until bedtime`. Three
+other variants also scored 34, but this one wins the head-to-head under the
+judge's ordered criteria: it leads on funny first against the punchier `keep
+breaking his heart` variant, and on originality first against `spend all day
+lying to that face` (which keeps the flagged cliché). All variants stayed
+within the 70–110-character final target.
 
 ## Validation
 
@@ -75,11 +83,11 @@ Validated without touching `/output`:
   under `work/`: `work/validation/out_a/entry.txt` and
   `work/validation/out_b/entry.txt`.
 - The two files are byte-identical. SHA-256:
-  `c6d5dad6aea57b59f94438efd8ea7132ac28e694cf5002bbd2cb6ec1d4f97f13`.
+  `8f4a07c3d5e26a4b845d89fd4e7584cc332d2f814386a743ff11485af0bd7940`.
 - The output strictly decodes as UTF-8, contains no `\n` or `\r`, is exactly
-  one line, is 84 characters (within 1–200), and is not whitespace-only.
+  one line, is 86 characters (within 1–200), and is not whitespace-only.
 - A copy of `main.py` executed with `python3 -P -s` (output directed to
-  `work/validation/out_copy/entry.txt`) produced identical bytes, also 84
+  `work/validation/out_copy/entry.txt`) produced identical bytes, also 86
   characters.
 - The default `/output/entry.txt` path was not exercised during validation.
 
